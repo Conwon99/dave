@@ -1,0 +1,39 @@
+{
+  "name": "Dave's Carpet & Upholstery Cleaning Service",
+  "location": "Ayr, United Kingdom",
+  "phone": "+44 7572 117556",
+  "phoneVerified": false,
+  "email": "daviem1981@hotmail.co.uk",
+  "tagline": "Expert carpet and upholstery cleaning in Ayr and surrounding areas.",
+  "services": [
+    "Residential carpet cleaning",
+    "Commercial carpet cleaning",
+    "Sofa & upholstery cleaning",
+    "Rug & mat cleaning",
+    "Stain removal specialist",
+    "Pet odor treatment",
+    "Deep carpet sanitization",
+    "Emergency spill response",
+    "Free consultation & quote"
+  ],
+  "pricing": [
+    {
+      "label": "Residential carpet cleaning",
+      "from": 25,
+      "currency": "GBP",
+      "note": "Per room"
+    },
+    {
+      "label": "Sofa & upholstery cleaning",
+      "from": 35,
+      "currency": "GBP",
+      "note": "Per item"
+    },
+    {
+      "label": "Commercial carpet cleaning",
+      "from": 0.50,
+      "currency": "GBP",
+      "note": "Per square meter"
+    }
+  ]
+} 
